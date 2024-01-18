@@ -7,19 +7,25 @@ These include AUR packages. I prefer to install them with `paru`, available in t
 bat
 bat-extras
 btop
-exa
+eza
 fd
 fish
+fisher
 fzf
-git-delta
+difftastic
 hexyl
 neofetch
 neovim
 openssh
 paru-bin
 starship
+tealdeer
 wget
 zoxide
+```
+
+### Fish plugins
+```
 ```
 
 ### System software
@@ -36,6 +42,7 @@ xdg-desktop-portal
 ### Graphical applications
 ```
 firefox
+firefox-i18n-de
 kitty
 keepassxc
 nextcloud-client
@@ -51,6 +58,35 @@ zathura-pdf-mupdf
 ttf-fira-sans
 ttf-firacode-nerd
 ttf-twemoji
+```
+
+### Hyprland specific
+```
+bluedevil
+blueman
+bluez-utils
+brightnessctl
+catppuccin-gtk-theme-macchiato
+dunst
+gnome-keyring
+grim
+hyprland
+kdeconnect
+imv
+nm-connection-editor
+playerctl
+polkit
+polkit-gnome
+rofi-lbonn-wayland-git
+slurp
+swaybg
+swayidle
+swaylock-effects-git
+waybar
+wl-clipboard
+wlogout
+xdg-desktop-portal-hyprland
+xdg-user-dirs
 ```
 
 ### KDE specific
